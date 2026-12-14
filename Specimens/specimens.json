@@ -478,7 +478,7 @@
       "captureUrl": "https://poly.cam/capture/5C28B3F7-F055-4719-B48F-3A33A0C79B0A"
     },
 
-[
+
   {
     "id": "S048",
     "title": "S048_FallenFamilyTree",
@@ -571,12 +571,12 @@
     "modelPath": "Specimens/models/S052_CraneWheels.glb",
     "thumbnail": "Specimens/images/S052_CraneWheels.png",
     "gifPath": "Specimens/images/S052_CraneWheels.gif"
-  }
-]
+  },
 
 
 
-    [
+
+    
   {
     "id": "S053",
     "title": "S053_StudentIntifadaTent",
