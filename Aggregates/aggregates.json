@@ -49,5 +49,25 @@
       "curatedBy": "What A Mess</a>",
       "dateCreated": "2023-04-29"
     }
+
+        {
+      "id": "A006",
+      "title": "Mourning A Stranger",
+      "description": "Retracing the steps of an influencial family in Gothenburg.",
+      "thumbnail": "images/A006.png",
+      "specimenIds": ["S048", "S049", "S050", "S051", "S052"],
+      "curatedBy": "What A Mess</a>",
+      "dateCreated": "024-01-31"
+    }
+
+        {
+      "id": "A007",
+      "title": "GAZAPLATSEN",
+      "description": "Captures from the student encampment in Gothenburg University, which held up for 192 days in protest of the university's complicity in the genocide in Gaza.",
+      "thumbnail": "images/A007.png",
+      "specimenIds": ["S053", "S0254", "S055", "S056", "S057","S058"],
+      "curatedBy": "What A Mess</a>",
+      "dateCreated": "2024-11-20"
+    }
   ]
 }
