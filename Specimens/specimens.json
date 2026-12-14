@@ -477,19 +477,223 @@
       "gifPath": "",
       "captureUrl": "https://poly.cam/capture/5C28B3F7-F055-4719-B48F-3A33A0C79B0A"
     },
-        {
-      "id": "S048",
-      "title": "Fallen Family Tree",
-      "location": "Gothenburg, Sweden",
-      "latitude": 57.68,
-      "longitude": 11.94,
-      "date": "2024-01-31",
-      "description": "A tree planted to represent the deceased family members of the estate, has fallen.",
-      "contributor": "Hugo Pilate",
-      "modelPath": "S048_FallenFamilyTree.glb",
-      "thumbnail": "",
-      "gifPath": "",
-      "captureUrl": ""
-    }
+
+[
+  {
+    "id": "S048",
+    "title": "S048_FallenFamilyTree",
+    "location": "Änggårdsbergen, Gothenburg, Sweden",
+    "latitude": 57.68,
+    "longitude": 11.94,
+    "date": "2024-01-31",
+    "description": "A fallen tree trunk lying on the forest floor, its bark split open and the wood beneath splintered into pale shards. Moss creeps over the trunk and copper beech leaves gather in every hollow.",
+    "tags": [
+      "mourning",
+      "nature",
+      "forest",
+      "decay",
+      "wood"
+    ],
+    "modelPath": "Specimens/models/S048_FallenFamilyTree.glb",
+    "thumbnail": "Specimens/images/S048_FallenFamilyTree.png",
+    "gifPath": "Specimens/images/S048_FallenFamilyTree.gif"
+  },
+  {
+    "id": "S049",
+    "title": "S049_ForestStairs",
+    "location": "Änggårdsbergen, Gothenburg, Sweden",
+    "latitude": 57.68,
+    "longitude": 11.94,
+    "date": "2024-01-31",
+    "description": "A flight of stairs on a forest path, almost buried under fallen beech leaves, with cushions of bright green moss growing over the steps.",
+    "tags": [
+      "mourning",
+      "nature",
+      "forest",
+      "path"
+    ],
+    "modelPath": "Specimens/models/S049_ForestStairs.glb",
+    "thumbnail": "Specimens/images/S049_ForestStairs.png",
+    "gifPath": "Specimens/images/S049_ForestStairs.gif"
+  },
+  {
+    "id": "S050",
+    "title": "S050_LillaAngardenFamilyWall",
+    "location": "Lilla Änggården, Gothenburg, Sweden",
+    "latitude": 57.6853,
+    "longitude": 11.9496,
+    "date": "2024-01-31",
+    "description": "The white wooden facade of Lilla Änggården, a family country house that the Grén family owned from the 1840s until it was donated to the City of Gothenburg in 1963. The scan takes in its windows, its green doors and the gravel and autumn leaves at its foot.",
+    "tags": [
+      "mourning",
+      "architecture",
+      "heritage",
+      "family",
+      "house"
+    ],
+    "modelPath": "Specimens/models/S050_LillaAngardenFamilyWall.glb",
+    "thumbnail": "Specimens/images/S050_LillaAngardenFamilyWall.png",
+    "gifPath": "Specimens/images/S050_LillaAngardenFamilyWall.gif"
+  },
+  {
+    "id": "S051",
+    "title": "S051_HistoricalGBG",
+    "location": "Gothenburg, Sweden",
+    "latitude": 57.706984,
+    "longitude": 11.960664,
+    "date": "2024-01-31",
+    "description": "A street exhibition of historical black-and-white photographs of Gothenburg, showing old harbour scenes, sailing ships and city buildings such as Packhusplatsen (1951). Together the captioned panels form a layered memory of the city.",
+    "tags": [
+      "mourning",
+      "history",
+      "urban",
+      "photography",
+      "memory"
+    ],
+    "modelPath": "Specimens/models/S051_HistoricalGBG.glb",
+    "thumbnail": "Specimens/images/S051_HistoricalGBG.png",
+    "gifPath": "Specimens/images/S051_HistoricalGBG.gif"
+  },
+  {
+    "id": "S052",
+    "title": "S052_CraneWheels",
+    "location": "Gothenburg, Sweden",
+    "latitude": 57.707003,
+    "longitude": 11.948809,
+    "date": "2024-01-31",
+    "description": "The red-painted wheels and steel undercarriage of a crane, a remnant of industrial machinery that once moved along its rails.",
+    "tags": [
+      "mourning",
+      "industrial",
+      "machinery",
+      "steel"
+    ],
+    "modelPath": "Specimens/models/S052_CraneWheels.glb",
+    "thumbnail": "Specimens/images/S052_CraneWheels.png",
+    "gifPath": "Specimens/images/S052_CraneWheels.gif"
+  }
+]
+
+
+
+    [
+  {
+    "id": "S053",
+    "title": "S053_StudentIntifadaTent",
+    "location": "Vasaplatsen, Gothenburg, Sweden",
+    "latitude": 57.6994,
+    "longitude": 11.97,
+    "date": "2024-11-20",
+    "description": "The main tent of the student encampment at Vasaplatsen. Its white canvas walls are covered in hand-painted banners and slogans, with a heart-shaped Palestinian flag emblem above the entrance and flags, bottles and personal belongings gathered inside.",
+    "tags": [
+      "gazaplatsen",
+      "protest",
+      "encampment",
+      "tent",
+      "activism"
+    ],
+    "modelPath": "Specimens/models/S053_StudentIntifadaTent.glb",
+    "thumbnail": "Specimens/images/S053_StudentIntifadaTent.png",
+    "gifPath": "Specimens/images/S053_StudentIntifadaTent.gif"
+  },
+  {
+    "id": "S054",
+    "title": "S054_BackTents",
+    "location": "Vasaplatsen, Gothenburg, Sweden",
+    "latitude": 57.6994,
+    "longitude": 11.97,
+    "date": "2024-11-20",
+    "description": "The rear of the encampment: a cluster of sleeping tents and blue tarpaulin shelters raised on wooden pallets, with walkways laid across the trampled grass and straw.",
+    "tags": [
+      "gazaplatsen",
+      "protest",
+      "encampment",
+      "tent",
+      "shelter"
+    ],
+    "modelPath": "Specimens/models/S054_BackTents.glb",
+    "thumbnail": "Specimens/images/S054_BackTents.png",
+    "gifPath": "Specimens/images/S054_BackTents.gif"
+  },
+  {
+    "id": "S055",
+    "title": "S055_Kitchen",
+    "location": "Vasaplatsen, Gothenburg, Sweden",
+    "latitude": 57.6994,
+    "longitude": 11.97,
+    "date": "2024-11-20",
+    "description": "The camp's shared kitchen: improvised tables, crates and pots under blue tarpaulins, with water containers, food supplies and pallet floors laid over artificial turf.",
+    "tags": [
+      "gazaplatsen",
+      "protest",
+      "encampment",
+      "kitchen",
+      "community"
+    ],
+    "modelPath": "Specimens/models/S055_Kitchen.glb",
+    "thumbnail": "Specimens/images/S055_Kitchen.png",
+    "gifPath": "Specimens/images/S055_Kitchen.gif"
+  },
+  {
+    "id": "S056",
+    "title": "S056_MassGrave",
+    "location": "Vasaplatsen, Gothenburg, Sweden",
+    "latitude": 57.6994,
+    "longitude": 11.97,
+    "date": "2024-11-20",
+    "description": "A memorial installation in the grass: rows of shrouded figures wrapped in blue and dark fabric, laid out among autumn leaves and plastic sheeting to represent the dead in Gaza.",
+    "tags": [
+      "gazaplatsen",
+      "protest",
+      "memorial",
+      "installation",
+      "mourning"
+    ],
+    "modelPath": "Specimens/models/S056_MassGrave.glb",
+    "thumbnail": "Specimens/images/S056_MassGrave.png",
+    "gifPath": "Specimens/images/S056_MassGrave.gif"
+  },
+  {
+    "id": "S057",
+    "title": "S057_Library",
+    "location": "Vasaplatsen, Gothenburg, Sweden",
+    "latitude": 57.6994,
+    "longitude": 11.97,
+    "date": "2024-11-20",
+    "description": "The encampment's library: a small bookshelf and cardboard signs set among the tents and grass, offering books and reading material to visitors and residents.",
+    "tags": [
+      "gazaplatsen",
+      "protest",
+      "encampment",
+      "library",
+      "education"
+    ],
+    "modelPath": "Specimens/models/S057_Library.glb",
+    "thumbnail": "Specimens/images/S057_Library.png",
+    "gifPath": "Specimens/images/S057_Library.gif"
+  },
+  {
+    "id": "S058",
+    "title": "S058_InfoTent",
+    "location": "Vasaplatsen, Gothenburg, Sweden",
+    "latitude": 57.6994,
+    "longitude": 11.97,
+    "date": "2024-11-20",
+    "description": "The information point of the encampment: printed posters, photographs, leaflets and hand-lettered signs displayed on boards and tables around the tent, explaining the protest to passers-by.",
+    "tags": [
+      "gazaplatsen",
+      "protest",
+      "encampment",
+      "information",
+      "posters"
+    ],
+    "modelPath": "Specimens/models/S058_InfoTent.glb",
+    "thumbnail": "Specimens/images/S058_InfoTent.png",
+    "gifPath": "Specimens/images/S058_InfoTent.gif"
+  }
+]
+
+
+    
   ]
 }
